@@ -13,3 +13,34 @@
  *= require_tree .
  *= require_self
  */
+
+ body {
+  background-color: #fff8e7;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: #c62828;
+  font-weight: bold;
+}
+
+.restaurant-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.btn-food {
+  background-color: #ffc107;
+  color: #b71c1c;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.btn-food:hover {
+  background-color: #ffca28;
+}
